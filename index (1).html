@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDoList</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>ToDoList</h1>
+    </header>
+    <main>
+        <form class="form">
+            <div class="form_wrapper">
+                <label for="Task_title">Task title</label>
+                <input 
+                type="text" 
+                id="Task_title" 
+                class="form_input" 
+                placeholder="Enter task title"
+                />
+            </div>
+            <div class="form_wrapper">
+                <label for="Task_description">Task description</label>
+                <textarea 
+                id="Task_description" 
+                class="form_textarea" 
+                rows="5"
+                cols="30"
+                placeholder="Enter task description"
+                ></textarea>
+            </div>
+            <div class="form_wrapper">
+                <label for="Task_select">Choose direction</label>
+                <select name="" id="Task_select" class="task_select">
+                    <option hidden="">Choose direction</option>
+                    <option value="test">Test</option>
+                </select>
+            </div>
+            <input type="submit" value="Create Task">
+        </form>
+        <div class="line"></div>
+        <div class="tasks">
+            <h2>To be done</h2>
+
+            <div class="wait">
+            </div>
+
+            <h2>Done</h2>
+            <div class="done"></div>
+        </div>
+    </main>
+
+
+
+    <script src="scripts.js"></script>
+</body>
+</html>
